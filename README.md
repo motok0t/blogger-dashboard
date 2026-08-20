@@ -23,6 +23,7 @@ Web application for aggregating and viewing blogger videos with analytics dashbo
 ### 1. Clone repository
 
 git clone https://github.com/motok0t/blogger-dashboard.git
+
 cd blogger-dashboard
 
 ### 2. Install dependencies
