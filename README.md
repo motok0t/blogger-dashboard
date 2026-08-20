@@ -50,6 +50,7 @@ node server.js
 
 ## Структура проекта
 
+```text
 blogger-dashboard/
 ├── server.js
 ├── package.json
@@ -60,6 +61,7 @@ blogger-dashboard/
     ├── index.html
     ├── styles.css
     └── script.js
+```
 
 ## Примечания
 
