@@ -1,54 +1,53 @@
-# Блог-дашборд для внутренних блогеров
+# Blogger Dashboard
 
-Веб-приложение для агрегации и просмотра видео блогеров с дашбордом аналитики и личными кабинетами.
+Web application for aggregating and viewing blogger videos with analytics dashboard and personal profiles.
 
-## Функционал
+## Features
 
-- Лента видео в виде карточек (Pinterest-стиль)
-- Список видео в виде таблицы с возможностью удаления
-- Дашборд со статистикой: количество видео, просмотров, блогеров
-- Фильтрация видео по блогерам
-- Личный кабинет блогера с его статистикой и видео
-- Добавление нового видео (мок-форма)
+- Video feed in card layout (Pinterest-style)
+- Video list as a table with delete option
+- Dashboard with statistics: total videos, views, bloggers
+- Filter videos by blogger
+- Blogger profile with stats and videos
+- Add new video (mock form)
 
-## Технологии
+## Technologies
 
 - Node.js + Express
 - JavaScript (vanilla) + HTML + CSS
-- Apify API (Instagram-парсинг)
+- Apify API (Instagram scraping)
 - Git
 
-## Установка и запуск
+## Installation and Setup
 
-### 1. Клонирование репозитория
+### 1. Clone repository
 
 git clone https://github.com/motok0t/blogger-dashboard.git
-
 cd blogger-dashboard
 
-### 2. Установка зависимостей
+### 2. Install dependencies
 
 npm install
 
-### 3. Настройка Apify API (опционально)
+### 3. Apify API setup (optional)
 
-Для работы с реальными данными из Instagram:
+To fetch real data from Instagram:
 
-1. Зарегистрируйтесь на Apify.com
-2. В настройках аккаунта создайте API-ключ
-3. В корне проекта создайте файл .env:
+1. Sign up at Apify.com
+2. Create an API key in account settings
+3. Create a .env file in project root:
 
-APIFY_API_KEY=ваш_ключ_здесь
+APIFY_API_KEY=your_api_key_here
 
-Важно: на бесплатном тарифе Apify не предоставляет резидентные прокси, необходимые для обхода защиты Instagram. Поэтому на практике данные из Instagram могут не подгружаться. В этом случае сервер автоматически использует мок-данные, чтобы весь функционал оставался работоспособным.
+Note: Apify free tier does not provide residential proxies required to bypass Instagram restrictions. If data fetching fails, the server automatically falls back to mock data.
 
-### 4. Запуск сервера
+### 4. Start server
 
 node server.js
 
-Откройте в браузере: http://localhost:3000
+Open in browser: http://localhost:3000
 
-## Структура проекта
+## Project Structure
 
 ```text
 blogger-dashboard/
@@ -63,10 +62,10 @@ blogger-dashboard/
     └── script.js
 ```
 
-## Примечания
+## Notes
 
-- При первом запуске сервер пытается получить данные из Apify.
-- Если запрос не удался или вернулось мало постов (менее 3), автоматически подгружаются мок-данные.
-- После запуска сервера обновите страницу (F5), чтобы увидеть ленту.
-- Все функции (лента, список, дашборд, профили, добавление видео) полностью работают на мок-данных.
-- Код готов к интеграции с платными тарифами Apify и резидентными прокси.
+- On first start, server attempts to fetch data from Apify.
+- If the request fails or returns less than 3 posts, mock data is used automatically.
+- Refresh the page (F5) after starting the server to see the feed.
+- All features (feed, list, dashboard, profiles, add video) work fully with mock data.
+- Code is ready for integration with paid Apify plans and residential proxies.
