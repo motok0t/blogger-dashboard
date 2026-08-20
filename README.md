@@ -23,6 +23,7 @@
 ### 1. Клонирование репозитория
 
 git clone https://github.com/motok0t/blogger-dashboard
+
 cd blogger-dashboard
 
 ### 2. Установка зависимостей
