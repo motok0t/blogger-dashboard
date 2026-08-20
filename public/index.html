@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог-дашборд</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Блог-дашборд</h1>
+            <nav>
+                <button id="allBtn" class="active">Все видео</button>
+                <button id="dashboardBtn">Дашборд</button>
+            </nav>
+        </header>
+
+        <div id="dashboard" style="display:none;"></div>
+        <div id="blogers-list"></div>
+        <div id="profile" style="display:none;"></div>
+        <div id="video-section">
+            <div class="view-toggle">
+                <button id="gridView" class="active">Лента</button>
+                <button id="listView">Список</button>
+                <button id="addVideoBtn" class="add-btn">➕ Добавить видео</button>
+            </div>
+            <div id="video-list"></div>
+        </div>
+    </div>
+
+    <div id="addModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Добавить новое видео</h2>
+            <form id="addVideoForm">
+                <label>Название:</label>
+                <input type="text" id="videoTitle" required>
+                <label>Ссылка на Instagram:</label>
+                <input type="url" id="videoUrl" placeholder="https://www.instagram.com/p/..." required>
+                <label>Блогер:</label>
+                <select id="videoBloger"></select>
+                <button type="submit">Добавить</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
